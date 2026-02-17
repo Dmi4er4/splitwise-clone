@@ -1,0 +1,115 @@
+{
+  "auth": {
+    "signIn": "Inicia sesión en tu cuenta",
+    "username": "Nombre de usuario",
+    "password": "Contraseña",
+    "signingIn": "Iniciando sesión...",
+    "signInButton": "Iniciar sesión",
+    "noAccount": "¿No tienes una cuenta? Regístrate aquí",
+    "loginFailed": "Error al iniciar sesión. Verifica tus credenciales.",
+    "register": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "fullName": "Nombre completo (opcional)",
+    "registering": "Registrando...",
+    "registerButton": "Registrarse",
+    "hasAccount": "¿Ya tienes una cuenta? Inicia sesión aquí",
+    "registerFailed": "Error al registrarse. Por favor, inténtalo de nuevo."
+  },
+  "navbar": {
+    "title": "Splitwise Clone",
+    "groups": "Grupos",
+    "logout": "Cerrar sesión"
+  },
+  "groups": {
+    "title": "Mis Grupos",
+    "createGroup": "Crear Grupo",
+    "noGroups": "Aún no tienes grupos.",
+    "createFirst": "Crea tu primer grupo",
+    "memberCount": "{{count}} miembro",
+    "memberCount_plural": "{{count}} miembros",
+    "expenseCount": "{{count}} gasto",
+    "expenseCount_plural": "{{count}} gastos"
+  },
+  "groupDetails": {
+    "backToGroups": "Volver a Grupos",
+    "members": "Miembros",
+    "expenses": "Gastos",
+    "balance": "Balance",
+    "addMember": "Agregar Miembro",
+    "addExpense": "Agregar Gasto"
+  },
+  "createGroup": {
+    "title": "Crear Grupo",
+    "name": "Nombre del Grupo",
+    "description": "Descripción (opcional)",
+    "creating": "Creando...",
+    "create": "Crear",
+    "cancel": "Cancelar"
+  },
+  "addMember": {
+    "title": "Agregar Miembro",
+    "usernameOrEmail": "Nombre de usuario o Correo electrónico",
+    "adding": "Agregando...",
+    "add": "Agregar",
+    "cancel": "Cancelar",
+    "provideUsernameOrEmail": "Proporcione nombre de usuario o correo electrónico"
+  },
+  "expenses": {
+    "title": "Gastos",
+    "addExpense": "Agregar Gasto",
+    "addFirst": "Agrega tu primer gasto",
+    "noExpenses": "Aún no hay gastos.",
+    "paidBy": "Pagado por {{username}} el {{date}}",
+    "splits": "Divisiones:",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {{page}}"
+  },
+  "createExpense": {
+    "title": "Crear Gasto",
+    "editTitle": "Editar Gasto",
+    "amount": "Cantidad",
+    "currency": "Moneda",
+    "description": "Descripción",
+    "date": "Fecha",
+    "paidBy": "Pagado Por",
+    "splitType": "Tipo de División",
+    "equalSplit": "División Igual",
+    "customSplit": "División Personalizada",
+    "customSplits": "Divisiones Personalizadas",
+    "amountMode": "Cantidad",
+    "percentageMode": "Porcentaje",
+    "total": "Total",
+    "creating": "Creando...",
+    "updating": "Actualizando...",
+    "create": "Crear",
+    "update": "Actualizar",
+    "cancel": "Cancelar",
+    "splitsSumError": "La suma de las divisiones ({{total}}) debe ser igual al monto del gasto ({{amount}})",
+    "percentagesSumError": "La suma de los porcentajes ({{total}}%) debe ser igual al 100%",
+    "invalidValue": "Valor inválido para el usuario {{username}}",
+    "invalidAmount": "La cantidad debe ser mayor que 0",
+    "percentageExceeded": "El porcentaje para el usuario {{username}} no puede exceder el 100%",
+    "updateFailed": "Error al actualizar el gasto"
+  },
+  "balance": {
+    "title": "Resumen de Balance",
+    "allSettled": "¡Todos los balances están saldados!",
+    "owes": "{{debtor}} debe a {{creditor}}",
+    "loading": "Cargando balance...",
+    "error": "Error al cargar el balance"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar"
+  },
+  "roles": {
+    "admin": "Administrador",
+    "member": "Miembro"
+  }
+}
+

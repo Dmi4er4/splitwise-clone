@@ -1,0 +1,115 @@
+{
+  "auth": {
+    "signIn": "Melden Sie sich in Ihrem Konto an",
+    "username": "Benutzername",
+    "password": "Passwort",
+    "signingIn": "Anmelden...",
+    "signInButton": "Anmelden",
+    "noAccount": "Noch kein Konto? Hier registrieren",
+    "loginFailed": "Anmeldung fehlgeschlagen. Bitte überprüfen Sie Ihre Anmeldedaten.",
+    "register": "Erstellen Sie Ihr Konto",
+    "email": "E-Mail",
+    "fullName": "Vollständiger Name (optional)",
+    "registering": "Registrieren...",
+    "registerButton": "Registrieren",
+    "hasAccount": "Bereits ein Konto? Hier anmelden",
+    "registerFailed": "Registrierung fehlgeschlagen. Bitte versuchen Sie es erneut."
+  },
+  "navbar": {
+    "title": "Splitwise Clone",
+    "groups": "Gruppen",
+    "logout": "Abmelden"
+  },
+  "groups": {
+    "title": "Meine Gruppen",
+    "createGroup": "Gruppe erstellen",
+    "noGroups": "Sie haben noch keine Gruppen.",
+    "createFirst": "Erstellen Sie Ihre erste Gruppe",
+    "memberCount": "{{count}} Mitglied",
+    "memberCount_plural": "{{count}} Mitglieder",
+    "expenseCount": "{{count}} Ausgabe",
+    "expenseCount_plural": "{{count}} Ausgaben"
+  },
+  "groupDetails": {
+    "backToGroups": "Zurück zu Gruppen",
+    "members": "Mitglieder",
+    "expenses": "Ausgaben",
+    "balance": "Saldo",
+    "addMember": "Mitglied hinzufügen",
+    "addExpense": "Ausgabe hinzufügen"
+  },
+  "createGroup": {
+    "title": "Gruppe erstellen",
+    "name": "Gruppenname",
+    "description": "Beschreibung (optional)",
+    "creating": "Erstellen...",
+    "create": "Erstellen",
+    "cancel": "Abbrechen"
+  },
+  "addMember": {
+    "title": "Mitglied hinzufügen",
+    "usernameOrEmail": "Benutzername oder E-Mail",
+    "adding": "Hinzufügen...",
+    "add": "Hinzufügen",
+    "cancel": "Abbrechen",
+    "provideUsernameOrEmail": "Bitte geben Sie Benutzername oder E-Mail an"
+  },
+  "expenses": {
+    "title": "Ausgaben",
+    "addExpense": "Ausgabe hinzufügen",
+    "addFirst": "Fügen Sie Ihre erste Ausgabe hinzu",
+    "noExpenses": "Noch keine Ausgaben.",
+    "paidBy": "Bezahlt von {{username}} am {{date}}",
+    "splits": "Aufteilungen:",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page": "Seite {{page}}"
+  },
+  "createExpense": {
+    "title": "Ausgabe erstellen",
+    "editTitle": "Ausgabe bearbeiten",
+    "amount": "Betrag",
+    "currency": "Währung",
+    "description": "Beschreibung",
+    "date": "Datum",
+    "paidBy": "Bezahlt von",
+    "splitType": "Aufteilungstyp",
+    "equalSplit": "Gleiche Aufteilung",
+    "customSplit": "Benutzerdefinierte Aufteilung",
+    "customSplits": "Benutzerdefinierte Aufteilungen",
+    "amountMode": "Betrag",
+    "percentageMode": "Prozent",
+    "total": "Gesamt",
+    "creating": "Erstellen...",
+    "updating": "Aktualisieren...",
+    "create": "Erstellen",
+    "update": "Aktualisieren",
+    "cancel": "Abbrechen",
+    "splitsSumError": "Die Summe der Aufteilungen ({{total}}) muss dem Ausgabenbetrag ({{amount}}) entsprechen",
+    "percentagesSumError": "Die Summe der Prozentsätze ({{total}}%) muss 100% entsprechen",
+    "invalidValue": "Ungültiger Wert für Benutzer {{username}}",
+    "invalidAmount": "Der Betrag muss größer als 0 sein",
+    "percentageExceeded": "Der Prozentsatz für Benutzer {{username}} darf 100% nicht überschreiten",
+    "updateFailed": "Fehler beim Aktualisieren der Ausgabe"
+  },
+  "balance": {
+    "title": "Saldoübersicht",
+    "allSettled": "Alle Salden sind ausgeglichen!",
+    "owes": "{{debtor}} schuldet {{creditor}}",
+    "loading": "Saldo wird geladen...",
+    "error": "Fehler beim Laden des Saldos"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "close": "Schließen"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "member": "Mitglied"
+  }
+}
+

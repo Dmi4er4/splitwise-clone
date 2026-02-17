@@ -1,0 +1,115 @@
+{
+  "auth": {
+    "signIn": "Sign in to your account",
+    "username": "Username",
+    "password": "Password",
+    "signingIn": "Signing in...",
+    "signInButton": "Sign in",
+    "noAccount": "Don't have an account? Register here",
+    "loginFailed": "Login failed. Please check your credentials.",
+    "register": "Create your account",
+    "email": "Email",
+    "fullName": "Full Name (optional)",
+    "registering": "Registering...",
+    "registerButton": "Register",
+    "hasAccount": "Already have an account? Sign in here",
+    "registerFailed": "Registration failed. Please try again."
+  },
+  "navbar": {
+    "title": "Splitwise Clone",
+    "groups": "Groups",
+    "logout": "Logout"
+  },
+  "groups": {
+    "title": "My Groups",
+    "createGroup": "Create Group",
+    "noGroups": "You don't have any groups yet.",
+    "createFirst": "Create your first group",
+    "memberCount": "{{count}} member",
+    "memberCount_plural": "{{count}} members",
+    "expenseCount": "{{count}} expense",
+    "expenseCount_plural": "{{count}} expenses"
+  },
+  "groupDetails": {
+    "backToGroups": "Back to Groups",
+    "members": "Members",
+    "expenses": "Expenses",
+    "balance": "Balance",
+    "addMember": "Add Member",
+    "addExpense": "Add Expense"
+  },
+  "createGroup": {
+    "title": "Create Group",
+    "name": "Group Name",
+    "description": "Description (optional)",
+    "creating": "Creating...",
+    "create": "Create",
+    "cancel": "Cancel"
+  },
+  "addMember": {
+    "title": "Add Member",
+    "usernameOrEmail": "Username or Email",
+    "adding": "Adding...",
+    "add": "Add",
+    "cancel": "Cancel",
+    "provideUsernameOrEmail": "Provide either username or email"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "addExpense": "Add Expense",
+    "addFirst": "Add Your First Expense",
+    "noExpenses": "No expenses yet.",
+    "paidBy": "Paid by {{username}} on {{date}}",
+    "splits": "Splits:",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{page}}"
+  },
+  "createExpense": {
+    "title": "Create Expense",
+    "editTitle": "Edit Expense",
+    "amount": "Amount",
+    "currency": "Currency",
+    "description": "Description",
+    "date": "Date",
+    "paidBy": "Paid By",
+    "splitType": "Split Type",
+    "equalSplit": "Equal Split",
+    "customSplit": "Custom Split",
+    "customSplits": "Custom Splits",
+    "amountMode": "Amount",
+    "percentageMode": "Percentage",
+    "total": "Total",
+    "creating": "Creating...",
+    "updating": "Updating...",
+    "create": "Create",
+    "update": "Update",
+    "cancel": "Cancel",
+    "splitsSumError": "Splits sum ({{total}}) must equal expense amount ({{amount}})",
+    "percentagesSumError": "Percentages sum ({{total}}%) must equal 100%",
+    "invalidValue": "Invalid value for user {{username}}",
+    "invalidAmount": "Amount must be greater than 0",
+    "percentageExceeded": "Percentage for user {{username}} cannot exceed 100%",
+    "updateFailed": "Failed to update expense"
+  },
+  "balance": {
+    "title": "Balance Summary",
+    "allSettled": "All balances are settled!",
+    "owes": "{{debtor}} owes {{creditor}}",
+    "loading": "Loading balance...",
+    "error": "Error loading balance"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close"
+  },
+  "roles": {
+    "admin": "Admin",
+    "member": "Member"
+  }
+}
+

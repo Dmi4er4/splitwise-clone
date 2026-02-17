@@ -1,0 +1,123 @@
+{
+  "auth": {
+    "signIn": "Войдите в свой аккаунт",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "signingIn": "Вход...",
+    "signInButton": "Войти",
+    "noAccount": "Нет аккаунта? Зарегистрируйтесь здесь",
+    "loginFailed": "Ошибка входа. Проверьте свои учетные данные.",
+    "register": "Создайте свой аккаунт",
+    "email": "Email",
+    "fullName": "Полное имя (необязательно)",
+    "registering": "Регистрация...",
+    "registerButton": "Зарегистрироваться",
+    "hasAccount": "Уже есть аккаунт? Войдите здесь",
+    "registerFailed": "Ошибка регистрации. Пожалуйста, попробуйте снова."
+  },
+  "navbar": {
+    "title": "Splitwise Clone",
+    "groups": "Группы",
+    "logout": "Выйти"
+  },
+  "groups": {
+    "title": "Мои группы",
+    "createGroup": "Создать группу",
+    "noGroups": "У вас пока нет групп.",
+    "createFirst": "Создайте свою первую группу",
+    "memberCount": "{{count}} участник",
+    "memberCount_plural": "{{count}} участников",
+    "expenseCount": "{{count}} расход",
+    "expenseCount_plural": "{{count}} расходов"
+  },
+  "groupDetails": {
+    "backToGroups": "Назад к группам",
+    "members": "Участники",
+    "expenses": "Расходы",
+    "balance": "Баланс",
+    "addMember": "Добавить участника",
+    "addExpense": "Добавить расход"
+  },
+  "createGroup": {
+    "title": "Создать группу",
+    "name": "Название группы",
+    "description": "Описание (необязательно)",
+    "creating": "Создание...",
+    "create": "Создать",
+    "cancel": "Отмена"
+  },
+  "addMember": {
+    "title": "Добавить участника",
+    "usernameOrEmail": "Имя пользователя или Email",
+    "adding": "Добавление...",
+    "add": "Добавить",
+    "cancel": "Отмена",
+    "provideUsernameOrEmail": "Укажите имя пользователя или email"
+  },
+  "groupDetails": {
+    "backToGroups": "Назад к группам",
+    "members": "Участники",
+    "expenses": "Расходы",
+    "balance": "Баланс",
+    "addMember": "Добавить участника",
+    "addExpense": "Добавить расход"
+  },
+  "expenses": {
+    "title": "Расходы",
+    "addExpense": "Добавить расход",
+    "addFirst": "Добавьте свой первый расход",
+    "noExpenses": "Расходов пока нет.",
+    "paidBy": "Оплачено {{username}} {{date}}",
+    "splits": "Разделение:",
+    "previous": "Предыдущая",
+    "next": "Следующая",
+    "page": "Страница {{page}}"
+  },
+  "createExpense": {
+    "title": "Создать расход",
+    "editTitle": "Редактировать расход",
+    "amount": "Сумма",
+    "currency": "Валюта",
+    "description": "Описание",
+    "date": "Дата",
+    "paidBy": "Оплатил",
+    "splitType": "Тип разделения",
+    "equalSplit": "Равномерное",
+    "customSplit": "Произвольное",
+    "customSplits": "Произвольное разделение",
+    "amountMode": "Сумма",
+    "percentageMode": "Процент",
+    "total": "Итого",
+    "creating": "Создание...",
+    "updating": "Обновление...",
+    "create": "Создать",
+    "update": "Обновить",
+    "cancel": "Отмена",
+    "splitsSumError": "Сумма разделения ({{total}}) должна равняться сумме расхода ({{amount}})",
+    "percentagesSumError": "Сумма процентов ({{total}}%) должна равняться 100%",
+    "invalidValue": "Неверное значение для пользователя {{username}}",
+    "invalidAmount": "Сумма должна быть больше 0",
+    "percentageExceeded": "Процент для пользователя {{username}} не может превышать 100%",
+    "updateFailed": "Не удалось обновить расход"
+  },
+  "balance": {
+    "title": "Сводка баланса",
+    "allSettled": "Все балансы погашены!",
+    "owes": "{{debtor}} должен {{creditor}}",
+    "loading": "Загрузка баланса...",
+    "error": "Ошибка загрузки баланса"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "close": "Закрыть"
+  },
+  "roles": {
+    "admin": "Администратор",
+    "member": "Участник"
+  }
+}
+
